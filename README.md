@@ -16,12 +16,12 @@ Hi 👋
 firework — 摄像头实时捕捉手部 21 个关键点，在 Three.js 渲染的三维夜空里用手势放烟花，抬手即触发，不用鼠标键盘
 taoyi — 手势陶艺：双手识别直接给中央的 3D 陶瓷捏形、上色，把「动手」还给网页
 lizi — 基于 Three.js + MediaPipe 的 3D 粒子交互，用意念般的手势扰动粒子群
-tab-pip-switcher — 浏览器扩展：把任意标签页弹成置顶小窗，一边看参考页一边操作其他标签
+tab-pip-switcher — 浏览器扩展：把任意标签页弹成置顶小窗，一边看参考页一边操作其他标签<br></br>
 📊 GitHub Stats
 <div align="center">
 <!-- 原来这两张 github-readme-stats 卡片（vercel 公共实例）实测返回 503，图片加载不出来，先换成可用的 streak 卡。 如果你把 github-readme-stats fork 到自己域名上自建，再把下面注释里的域名换掉、取消注释即可： <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jyunia-Ea&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" alt="GitHub stats" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jyunia-Ea&layout=compact&theme=tokyonight&hide_border=true&locale=cn" alt="Top languages" /> -->
 <img height="160" src="https://streak-stats.demolab.com?user=Jyunia-Ea&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
+</div><br></br>
 🐍 Contribution Snake
 <div align="center">
 <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jyunia-Ea/Jyunia-Ea/output/github-contribution-grid-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jyunia-Ea/Jyunia-Ea/output/github-contribution-grid-snake.svg" /> <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Jyunia-Ea/Jyunia-Ea/output/github-contribution-grid-snake.svg" /> </picture>
