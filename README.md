@@ -6,9 +6,10 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Jyunia-Ea&label=Visitors&color=36BCF7&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/github/followers/Jyunia-Ea?label=Followers&style=flat-square&color=36BCF7" alt="followers" />
-<img src="https://img.shields.io/github/stars/Jyunia-Ea?label=Stars&style=flat-square&color=36BCF7" alt="stars" />
+<div align="center">
+
+<img height="160" src="https://streak-stats.demolab.com?user=Jyunia-Ea&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
 
 </div>
 
