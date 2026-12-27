@@ -1,7 +1,7 @@
 <div align="center">
 <a href="https://github.com/Jyunia-Ea"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=620&lines=Hi+there%2C+I%27m+Jyunia-Ea+%F0%9F%91%8B;I+build+things%2C+and+then+make+them+better.;Always+shipping%2C+always+learning." alt="Typing SVG" /> </a>
 <br/>
-<img src="https://komarev.com/ghpvc/?username=Jyunia-Ea&label=Visitors&color=36BCF7&style=flat-square" alt="profile views" /> <img src="https://img.shields.io/github/followers/Jyunia-Ea?label=Followers&style=flat-square&color=36BCF7" alt="followers" /> <img src="https://img.shields.io/github/stars/Jyunia-Ea?label=Stars&style=flat-square&color=36BCF7" alt="stars" />
+<img src="https://komarev.com/ghpvc/?username=Jyunia-Ea&label=Visitors&color=36BCF7&style=flat-square" alt="profile views" /> 
 </div>
 Hi 👋
 🔭 目前在做：vibecoding<br></br>
