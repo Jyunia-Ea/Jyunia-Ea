@@ -1,13 +1,13 @@
-<div align="center">
+<img width="432" height="34" alt="image" src="https://github.com/user-attachments/assets/69d411c5-9a2d-4484-84cf-e25b615b75e5" /><div align="center">
 <a href="https://github.com/Jyunia-Ea"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3200&pause=900&color=36BCF7&center=true&vCenter=true&width=620&lines=Hi+there%2C+I%27m+Jyunia-Ea+%F0%9F%91%8B;I+build+things%2C+and+then+make+them+better.;Always+shipping%2C+always+learning." alt="Typing SVG" /> </a>
 <br/>
 <img src="https://komarev.com/ghpvc/?username=Jyunia-Ea&label=Visitors&color=36BCF7&style=flat-square" alt="profile views" /> 
 </div>
-Hi 👋
+Hi 👋<br></br>
 🔭 目前在做：vibecoding<br></br>
-🌱 正在学：挖漏洞<br></br>
-💬 可以聊：在 AGI 的迅速发展下，一些新的想法<br></br>
-📫 联系我：281394601<br></br>
+🌱 正在学：漏洞<br></br>
+💬 可以聊：在探索AI与web的交汇点，用大模型赋能轻量级产品<br></br>
+📫 联系我：jynyu7592@gmail.com<br></br>
 🛠 Tech Stack
 <div align="center">
 <!-- 透明底图标：每个图标一个 img，没有方块底色。加减图标就增删一行 -->
