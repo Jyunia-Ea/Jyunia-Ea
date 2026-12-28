@@ -6,8 +6,7 @@
 Hi 👋<br></br>
 🔭 目前在做：vibecoding<br></br>
 🌱 正在学：漏洞<br></br>
-💬 可以聊：在探索AI与web的交汇点，用大模型赋能轻量级产品<br></br>
-📫 联系我：jynyu7592@gmail.com<br></br>
+💬 可以聊：探索 AI与Web的交汇点，用大模型赋能轻量级产品<br></br>
 🛠 Tech Stack
 <div align="center">
 <!-- 透明底图标：每个图标一个 img，没有方块底色。加减图标就增删一行 -->
