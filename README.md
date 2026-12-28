@@ -13,7 +13,7 @@ Hi 👋
 <!-- 透明底图标：每个图标一个 img，没有方块底色。加减图标就增删一行 -->
 <img height="34" src="https://cdn.simpleicons.org/python/3776AB" alt="Python" />  <img height="34" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" />  <img height="34" src="https://cdn.simpleicons.org/typescript/3178C6" alt="TypeScript" />  <img height="34" src="https://cdn.simpleicons.org/react/61DAFB" alt="React" />  <img height="34" src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" />  <img height="34" src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" />  <img height="34" src="https://cdn.simpleicons.org/git/F05032" alt="Git" />  <img height="34" src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" />  <img height="34" src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" />
 </div>
-📌 Featured Projects
+📌 Featured Projects<br></br>
 firework — 摄像头实时捕捉手部 21 个关键点，在 Three.js 渲染的三维夜空里用手势放烟花，抬手即触发，不用鼠标键盘<br></br>
 taoyi — 手势陶艺：双手识别直接给中央的 3D 陶瓷捏形、上色，把「动手」还给网页<br></br>
 lizi — 基于 Three.js + MediaPipe 的 3D 粒子交互，用意念般的手势扰动粒子群<br></br>
